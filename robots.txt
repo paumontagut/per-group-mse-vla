@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://paumontagut.github.io/per-group-mse-vla/sitemap.xml
+Sitemap: https://paumontagut.com/per-group-mse-vla/sitemap.xml
