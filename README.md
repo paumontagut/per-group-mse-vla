@@ -6,7 +6,7 @@
 ![1st place](https://img.shields.io/badge/AIRoA%20VLA%20Pipeline-1st%20%2F%2036-yellow.svg)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.00253-b31b1b.svg)](https://arxiv.org/abs/2606.00253)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-PauMontagut%2Fper--group--mse--smolvla-blue)](https://huggingface.co/PauMontagut/per-group-mse-smolvla)
-[![Project page](https://img.shields.io/badge/project%20page-paumontagut.github.io%2Fper--group--mse--vla-3D7ABF.svg)](https://paumontagut.github.io/per-group-mse-vla/)
+[![Project page](https://img.shields.io/badge/project%20page-paumontagut.com%2Fper--group--mse--vla-3D7ABF.svg)](https://paumontagut.com/per-group-mse-vla/)
 
 > **Under construction.** This repository is being cleaned up after the ICRA 2026
 > workshop. If you found it from the poster QR or the paper, the most useful files
